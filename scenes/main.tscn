@@ -1,3 +1,11 @@
-[gd_scene format=3 uid="uid://main"]
+[gd_scene load_steps=3 format=3 uid="uid://main"]
+
+[ext_resource type="PackedScene" path="res://scenes/maps/test_map.tscn" id="1_map"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2_player"]
 
 [node name="Main" type="Node2D"]
+
+[node name="TestMap" parent="." instance=ExtResource("1_map")]
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+position = Vector2(200, 150)
